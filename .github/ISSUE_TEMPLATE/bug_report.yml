@@ -1,0 +1,56 @@
+name: Bug report
+description: Something does not work as the README says it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Issues are public, so leave out anything private: names of real people, paths from your
+        machine, tokens. A security problem goes through a private report instead, as the
+        [security policy](https://github.com/sideroots/.github/blob/main/SECURITY.md) describes.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce it
+      description: >-
+        The fewest steps or the smallest input that shows it. If the input comes from real use,
+        replace its real values with made-up ones before you post it. If the project has a sample
+        input, its README says where it is.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: What the program printed, on both stdout and stderr.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: "0.1.0, or the output of: git rev-parse --short HEAD"
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime version
+      description: "For a Java project, the first line of: java -version"
+      placeholder: 'openjdk version "25.0.1" 2025-10-21 LTS'
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - macOS
+        - Linux
+        - Other
+    validations:
+      required: true
