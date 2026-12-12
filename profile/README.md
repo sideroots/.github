@@ -1,4 +1,4 @@
-<p align="center"><img src="sideroots.svg" alt="sideroots" width="160"></p>
+<p align="center"><img src="sideroots-mark.svg" alt="sideroots" width="200"></p>
 
 <h1 align="center">sideroots</h1>
 
