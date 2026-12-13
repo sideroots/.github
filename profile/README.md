@@ -12,7 +12,7 @@ Every project is at version 0 for now, so anything may change between releases.
 | Project | What it is |
 |---|---|
 | [core-java](https://github.com/sideroots/core-java) | The small Java library the projects here share: a JSON reader and tests written as plain programs |
-| [statusline](https://github.com/sideroots/statusline) | A small status line for Claude Code, in Java |
+| [statusline](https://github.com/sideroots/statusline) | A small status line for Claude Code CLI, written in Java |
 
 How to contribute is in
 [CONTRIBUTING.md](https://github.com/sideroots/.github/blob/main/CONTRIBUTING.md), and how to
